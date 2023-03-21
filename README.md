@@ -1,12 +1,29 @@
 # chatGPT 中文使用指南
 
-
 ## 使用途径
-* [OpenAI 官网](https://ai.com)
+### [OpenAI 官网](https://ai.com) 
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+(推荐) 注册后免费使用，无次数限制，官方出品，性能最强，技术最佳。缺点是国内注册困难：
+* 需要科学上网，使用的代理 IP 质量不好的话无法成功
+* 需要国外手机号验证，google voice 等虚拟号码无法通过验证，可使用淘宝解决 or [海外号码](https://sms-activate.org/)
+* 国内注册教程: https://cloud.tencent.com/developer/article/2190154
+
 ![chatGPT](imgs/openai_chatgpt.jpg)
-* [poe](https://poe.com/chatgpt) (推荐)
+
+### [poe](https://poe.com/chatgpt)
+
 ![poe](imgs/poe.jpg)
-* [微软必应](https://www.bing.com/)
+
+### [微软必应](https://www.bing.com/)
+
+(推荐) 注册后免费使用，有次数限制(经常调整)，需要使用微软的 Edge 浏览器访问 www.bing.com, 国内会重定向到 cn.bing.com 导致无法使用。国内使用有两种方法：
+* 科学上网访问 www.bing.com
+* 重定向访问 www.bing.com
+* [国内使用教程](https://zhuanlan.zhihu.com/p/612500707):https://zhuanlan.zhihu.com/p/612500707
+* [如果不想使用 Edge 想使用 Chrome 教程](https://cloud.tencent.com/developer/article/2235566)
+
 ![new_bing](imgs/new_bing.jpg)
 
 ### 替代品
@@ -16,7 +33,6 @@
 注册登陆后即可免费使用，并且由于 you.com 本身是搜索引擎，侧边栏会出现实时搜索结果
 
 ![youchat](imgs/you_chat.jpg)
-
 
 #### 更多工具
 [chatGPT 用法和 APP](https://gpt3demo.com/)
@@ -50,11 +66,6 @@
 [提示语自动生成](https://huggingface.co/spaces/merve/ChatGPT-prompt-generator)  
 
 ![prompt-gen](imgs/chatGPT_promote_gen.jpg)
-
-
-## chatGPT 学习资源
-
-
 
 ## 相关项目
 * [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)
