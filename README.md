@@ -158,6 +158,7 @@ ChatGPT 和 Wolfram|Alpha 结合，补足 chatGPT 数学计算方面的补足。
 ![prompt-gen](imgs/chatGPT_promote_gen.jpg)
 
 ### 提示词学习相关资料
+* [awesome-chatgpt](https://github.com/OpenMindClub/awesome-chatgpt)
 * [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)
 * [🧠ChatGPT 中文调教指南](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)
 * [ChatGPT调教指南-咒语指南-聊天提示词指南](https://github.com/wikieden/Awesome-ChatGPT-Prompts-CN)
