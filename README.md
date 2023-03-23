@@ -178,6 +178,12 @@ ChatGPT 和 Wolfram|Alpha 结合，补足 chatGPT 数学计算方面的补足。
 
 ![github_readme](imgs/gpt_readme.jpg)
 
+#### [GitHub 官方出品新一代代码编辑器：copilot-x](https://github.com/features/preview/copilot-x)
+
+目前可申请内测
+
+![copilot_x](imgs/github_copilot_x.png)
+
 ### chatGPT 浏览器插件
 * [chatGPT 接入谷歌: chatgpt-google-extension](https://chatgpt4google.com/)
 * [chatGPT 协助回答知乎问题: chat-gpt-zhihu-extension](https://chrome.google.com/webstore/detail/chatgpt-for-zhihu/dgoinfidjelfolhnkaableghhppplbak)
