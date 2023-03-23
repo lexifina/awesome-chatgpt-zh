@@ -10,6 +10,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [💻 OpenAI 官网](#-openai-官网)
     - [💻 poe](#-poe)
     - [💻 微软必应](#-微软必应)
+    - [💻 第三方开发者开发的 ChatGPT 客户端](#-第三方开发者开发的-chatgpt-客户端)
     - [💻 国外竞品](#-国外竞品)
       - [💻 Bard](#-bard)
       - [💻 YouChat](#-youchat)
