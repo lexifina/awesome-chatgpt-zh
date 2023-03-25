@@ -51,6 +51,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
       - [自动生成任何编程语言的文档: AutoDoc-ChatGPT](#自动生成任何编程语言的文档-autodoc-chatgpt)
       - [使用ChatGPT搭建微信聊天机器人](#使用chatgpt搭建微信聊天机器人)
       - [开源 chatGPT 替代品列表](#开源-chatgpt-替代品列表)
+      - [人人都能创建 GPT 工具: AI Anything](#人人都能创建-gpt-工具-ai-anything)
     - [chatGPT 浏览器插件](#chatgpt-浏览器插件)
   - [如何与 chatGPT 高效对话？——好的提示语学习](#如何与-chatgpt-高效对话好的提示语学习)
     - [Prompt 框架](#prompt-框架)
