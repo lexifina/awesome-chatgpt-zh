@@ -73,6 +73,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [语音/视频合成](#语音视频合成)
   - [思考](#思考)
     - [chatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
+  - [Stargazers](#stargazers)
 
 ## 什么是 chatGPT ?
 
@@ -494,3 +495,7 @@ Dolly 使用 Alpaca 数据，对两年前的开源EleutherAI 60亿参数模型�
 ### [GPT-4 ，人类迈向AGI的第一步](https://orangeblog.notion.site/GPT-4-AGI-8fc50010291d47efb92cbbd668c8c893)
 
 这篇论文不管是测试方法还是测试结论都非常精彩，强烈推荐看一遍，传送门在此 。[https://arxiv.org/pdf/2303.12712v1.pdf](https://arxiv.org/pdf/2303.12712v1.pdf)
+
+## Stargazers
+
+[![Stargazers over time](https://starchart.cc/yzfly/awesome-chatgpt-zh.svg)](https://starchart.cc/yzfly/awesome-chatgpt-zh)
