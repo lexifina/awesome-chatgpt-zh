@@ -10,6 +10,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [💻 OpenAI 官网](#-openai-官网)
     - [💻 poe](#-poe)
     - [💻 微软必应](#-微软必应)
+    - [国内可使用ChatGPT镜像站点: carrot](#国内可使用chatgpt镜像站点-carrot)
     - [可以直接在国内访问的ChatGPT网站](#可以直接在国内访问的chatgpt网站)
     - [💻 第三方开发者开发的 ChatGPT 客户端](#-第三方开发者开发的-chatgpt-客户端)
     - [💻 国外竞品](#-国外竞品)
@@ -73,7 +74,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [语音/视频合成](#语音视频合成)
   - [思考](#思考)
     - [chatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
-  - [Stargazers](#stargazers)
+  - [Star History](#star-history)
 
 ## 什么是 chatGPT ?
 
@@ -496,6 +497,6 @@ Dolly 使用 Alpaca 数据，对两年前的开源EleutherAI 60亿参数模型�
 
 这篇论文不管是测试方法还是测试结论都非常精彩，强烈推荐看一遍，传送门在此 。[https://arxiv.org/pdf/2303.12712v1.pdf](https://arxiv.org/pdf/2303.12712v1.pdf)
 
-## Stargazers
+## Star History
 
 [![Stargazers over time](https://starchart.cc/yzfly/awesome-chatgpt-zh.svg)](https://starchart.cc/yzfly/awesome-chatgpt-zh)
