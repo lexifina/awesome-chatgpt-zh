@@ -118,6 +118,12 @@ The code that builds this repository was written with AI tools. No model output 
 
 ![new_bing](imgs/new_bing.jpg)
 
+### 💻 第三方开发者开发的 ChatGPT 客户端
+
+- [lencx/ChatGPT](https://github.com/lencx/ChatGPT): 使用 rust 编写的, 基于 tauri 的跨平台 ChatGPT 客户端. 支持: Windows, Linux, MacOS. 本质是应用内嵌入 ChatGPT 网页, 需要翻墙.
+- [SlimeNull/OpenGptChat](https://github.com/SlimeNull/OpenGptChat): 使用 C# 编写的, 基于 WPF 的原生 Windows 客户端. 支持: Windows. 本质是调用 OpenAI 的 API, 所以你需要一个 OpenAI 账户. 内置反向代理, 国内可用.
+- [token/ChatGpt.Desktop](https://github.com/239573049/ChatGpt.Desktop): 使用 C# 编写的, 基于 Blazor Web Assembly 的跨平台客户端. 支持: Windows, Linux, MacOS, Android, iOS, Web. 本质是程序内内嵌自建网页并调用 API, 所以你需要一个 OpenAI 账户, 需要翻墙.
+
 ### 💻 国外竞品
 <ul>
 <li>
@@ -141,6 +147,19 @@ The code that builds this repository was written with AI tools. No model output 
 注册登陆后即可免费使用，并且由于 you.com 本身是搜索引擎，侧边栏会出现实时搜索结果
 
 ![youchat](imgs/you_chat.jpg)
+
+</details>
+</li>
+
+<li>
+<details>
+  <summary>💻 Phind </summary>
+  
+> https://phind.com/
+
+无需注册直接使用，并且由于 phind.com 本身是搜索引擎，侧边栏会出现实时搜索结果
+
+![phind](imgs/phind.png)
 
 </details>
 </li>
