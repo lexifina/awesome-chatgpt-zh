@@ -153,6 +153,19 @@ The code that builds this repository was written with AI tools. No model output 
 
 <li>
 <details>
+  <summary>💻 Phind </summary>
+  
+> https://phind.com/
+
+无需注册直接使用，并且由于 phind.com 本身是搜索引擎，侧边栏会出现实时搜索结果
+
+![phind](imgs/phind.png)
+
+</details>
+</li>
+
+<li>
+<details>
   <summary>💻 ChatSonic </summary>
   
 > https://writesonic.com/chat
