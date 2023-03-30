@@ -124,7 +124,7 @@ The code that builds this repository was written with AI tools. No model output 
 (推荐) 注册后免费使用，有次数限制(经常调整)，需要使用微软的 Edge 浏览器访问 www.bing.com, 国内会重定向到 cn.bing.com 导致无法使用。国内使用有两种方法：
 * 科学上网访问 www.bing.com
 * 重定向访问 www.bing.com
-* [国内使用教程](https://zhuanlan.zhihu.com/p/612500707):https://zhuanlan.zhihu.com/p/612500707
+* [国内使用教程](https://juejin.cn/post/7199557716998078522)
 * [如果不想使用 Edge 想使用 Chrome 教程](https://cloud.tencent.com/developer/article/2235566)
 
 ![new_bing](imgs/new_bing.jpg)
