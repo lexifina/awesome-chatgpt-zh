@@ -104,7 +104,6 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [AI 研究所](#ai-研究所)
   - [思考](#思考)
     - [ChatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
-    - [36氪研究院 | 2023年AIGC之ChatGPT行业研究报告](#36氪研究院--2023年aigc之chatgpt行业研究报告)
   - [ChatGPT 使用交流](#chatgpt-使用交流)
   - [关于赞赏——感谢您的认可，Star 和转发已经是最好的支持！](#关于赞赏感谢您的认可star-和转发已经是最好的支持)
   - [Star History](#star-history)
@@ -691,10 +690,6 @@ AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 ### [GPT-4 ，人类迈向AGI的第一步](https://orangeblog.notion.site/GPT-4-AGI-8fc50010291d47efb92cbbd668c8c893)
 
 这篇论文不管是测试方法还是测试结论都非常精彩，强烈推荐看一遍，传送门在此 。[https://arxiv.org/pdf/2303.12712v1.pdf](https://arxiv.org/pdf/2303.12712v1.pdf)
-
-### [36氪研究院 | 2023年AIGC之ChatGPT行业研究报告](https://36kr.com/p/2131399229861121)
-
-随着关键技术与基础理论不断突破，大算力、大数据、大模型将成为未来重点发展方向，带动自然语言处理、翻译模型、生成算法和数据集等细分要素持续提升，推动产出的内容细节、类型更丰富、质量更高。
 
 ## ChatGPT 使用交流
 
