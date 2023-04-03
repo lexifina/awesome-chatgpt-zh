@@ -737,6 +737,11 @@ AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 
 这篇论文不管是测试方法还是测试结论都非常精彩，强烈推荐看一遍，传送门在此 。[https://arxiv.org/pdf/2303.12712v1.pdf](https://arxiv.org/pdf/2303.12712v1.pdf)
 
+### OpenAI GPT4 技术报告
+
+报告链接：
+https://arxiv.org/abs/2303.08774
+
 ## ChatGPT 使用交流
 
 欢迎加入电报交流群讨论 ChatGPT 相关资源及日常使用等相关话题：
