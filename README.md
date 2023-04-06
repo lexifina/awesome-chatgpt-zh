@@ -120,7 +120,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [AI 研究所](#ai-研究所)
   - [思考](#思考)
     - [ChatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
-    - [真·万字长文：可能是全网最晚的ChatGPT技术总结](#真万字长文可能是全网最晚的chatgpt技术总结)
+    - [\[真·万字长文：可能是全网最晚的ChatGPT技术总结\](files/simpread-真 · 万字长文：可能是全网最晚的 ChatGPT 技术总结 - TechBeattech.md)](#真万字长文可能是全网最晚的chatgpt技术总结filessimpread-真--万字长文可能是全网最晚的-chatgpt-技术总结---techbeattechmd)
   - [ChatGPT 使用交流](#chatgpt-使用交流)
   - [关于赞赏——感谢您的认可，Star 和转发已经是最好的支持！](#关于赞赏感谢您的认可star-和转发已经是最好的支持)
   - [Star History](#star-history)
@@ -786,7 +786,9 @@ AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 报告链接：
 https://arxiv.org/abs/2303.08774
 
-### [真·万字长文：可能是全网最晚的ChatGPT技术总结](https://www.techbeat.net/article-info?id=4766)
+### [真·万字长文：可能是全网最晚的ChatGPT技术总结](files/simpread-真 · 万字长文：可能是全网最晚的 ChatGPT 技术总结 - TechBeattech.md)
+
+[原文链接](https://www.techbeat.net/article-info?id=4766)
 
 ChatGPT的强大能力是显而易见的，但对于人工智能领域不太熟悉的人，对这种黑盒的技术仍然会担忧或者不信任。恐惧通常来自于不了解，因此本文将为大家全面剖析ChatGPT的技术原理，尽量以简单通俗的文字为大家解惑。
 
