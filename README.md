@@ -266,6 +266,17 @@ The code that builds this repository was written with AI tools. No model output 
 
 <li>
 <details>
+  <summary>💻 通义千问</summary>
+
+阿里达摩院出品，目前未大规模开放，可申请使用
+
+![tongyi](imgs/ali_llm.jpg)
+
+</details>
+</li>
+
+<li>
+<details>
   <summary> 💻 ChatYuan: 元语功能型对话大模型</summary>
   
 > https://huggingface.co/spaces/tianpanyu/ChatYuan-Demo
