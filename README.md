@@ -243,6 +243,8 @@ The code that builds this repository was written with AI tools. No model output 
 
 > https://www.anthropic.com/product
 
+更新：Claude 模型现已经可以通过 slack 免费使用，地址: https://www.anthropic.com/claude-in-slack
+
 ![claude](imgs/claude.jpg)
 
 </details>
