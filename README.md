@@ -172,7 +172,7 @@ The code that builds this repository was written with AI tools. No model output 
 * 国内注册教程及各种问题解决: https://nujuo8y1qx.feishu.cn/docx/AdqEdlT52oBiawx6Vv2cc89DnLb
 * [Plus 开通教程](https://github.com/gclhaha/chatGPT-plus-guide) 技术路线是 RMB -> USDT —> Depay 虚拟卡 -> 充值，优点是匿名性好，缺点是操作复杂
 * 开通 Plus 的另一条技术路线是: RMB -> nobepay 虚拟卡 -> 充值，优点是操作简单，缺点是需要绑定微信手机号等个人信息
-  * [nobepay 虚拟卡开卡教程](https://zhuanlan.zhihu.com/p/619289623)
+  * [nobepay 虚拟卡开卡教程](https://zhuanlan.zhihu.com/p/619289623), [nobepay 官网](https://www.nobepay.com/)
   * [防止失效备份教程](imgs/nobepay_chatgpt.png)
 
 ![ChatGPT](imgs/openai_chatgpt.jpg)
