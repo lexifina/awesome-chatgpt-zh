@@ -942,11 +942,19 @@ AutoGPT: prompt 工程的下一个前沿，通向 AGI 之路！
 
 AutoGPT 正在互联网上掀起一场风暴，它无处不在。很快，已经有网友上手实验了，该用户让 AutoGPT 建立一个网站，不到 3 分钟 AutoGPT 就成功了。期间 AutoGPT 使用了 React 和 Tailwind CSS，全凭自己，人类没有插手。看来程序员之后真就不再需要编码了。
 
+[在线体验](https://www.cognosys.ai/) 目前免费
+
 ### [babyagi](https://github.com/yoheinakajima/babyagi)
+
+[在线体验](https://godmode.space/)
 
 [中文博客-babyagi: 人工智能任务管理系统](https://juejin.cn/post/7218815501433946173)
 
 ![babyagi](imgs/babyagi.jpg)
+
+### [AgentGPT](https://github.com/reworkd/AgentGPT)
+
+[在线体验](https://agentgpt.reworkd.ai/) 目前免费，可自备 key
 
 ### [OpenAGI](https://github.com/agiresearch/OpenAGI)
 
