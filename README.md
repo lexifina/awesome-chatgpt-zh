@@ -142,6 +142,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
   - [AGI](#agi)
     - [Awesome-AGI](#awesome-agi)
     - [Auto-GPT](#auto-gpt)
+    - [AutoGPT 插件：Auto-GPT-Plugins](#autogpt-插件auto-gpt-plugins)
     - [AutoGPT 项目的图形界面：AutoGPT-GUI](#autogpt-项目的图形界面autogpt-gui)
     - [babyagi](#babyagi)
     - [AgentGPT](#agentgpt)
@@ -942,7 +943,7 @@ AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 ### [Awesome-AGI](https://github.com/yzfly/Awesome-AGI)
  AGI 精选资源，持续更新中，欢迎关注和 star~
 
-### [Auto-GPT](https://github.com/Torantulino/Auto-GPT)
+### [Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT)
 AutoGPT: prompt 工程的下一个前沿，通向 AGI 之路！
 
 特斯拉前 AI 总监、刚刚回归 OpenAI 的 Andrej Karpathy 也大力宣传，并在推特赞扬：「AutoGPT 是 prompt 工程的下一个前沿。」
