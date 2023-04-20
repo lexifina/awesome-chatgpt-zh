@@ -123,6 +123,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [Auto-GPT](#auto-gpt)
     - [ChatGPT 控制所有AI模型: HuggingGPT](#chatgpt-控制所有ai模型-hugginggpt)
     - [babyagi](#babyagi)
+    - [更多 AGI 项目](#更多-agi-项目)
   - [思考](#思考)
     - [ChatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
     - [真·万字长文：可能是全网最晚的ChatGPT技术总结](#真万字长文可能是全网最晚的chatgpt技术总结)
@@ -854,6 +855,7 @@ AutoGPT 正在互联网上掀起一场风暴，它无处不在。很快，已经
 
 ![babyagi](imgs/babyagi.jpg)
 
+### 更多 AGI 项目
 -|-|-|-
 |[Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT) |![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/Auto-GPT?style=social)|An experimental open-source attempt to make GPT-4 fully autonomous.|-|
 |[Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins) |![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/Auto-GPT-Plugins?style=social)|Plugins for Auto-GPT.|-|
