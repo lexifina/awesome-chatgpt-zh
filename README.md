@@ -14,6 +14,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
   - [什么是 ChatGPT ?](#什么是-chatgpt-)
   - [使用途径](#使用途径)
     - [💻 OpenAI 官网](#-openai-官网)
+      - [Plus 开通教程](#plus-开通教程)
     - [💻 poe](#-poe)
     - [💻 微软必应](#-微软必应)
     - [国内可使用ChatGPT镜像站点](#国内可使用chatgpt镜像站点)
@@ -134,10 +135,14 @@ The code that builds this repository was written with AI tools. No model output 
 * 需要科学上网，使用的代理 IP 质量不好的话无法成功
 * 需要国外手机号验证，google voice 等虚拟号码无法通过验证，可使用淘宝解决 or [海外号码](https://sms-activate.org/)
 * 国内注册教程及各种问题解决: https://nujuo8y1qx.feishu.cn/docx/AdqEdlT52oBiawx6Vv2cc89DnLb
-* [Plus 开通教程](https://github.com/gclhaha/chatGPT-plus-guide) 技术路线是 RMB -> USDT —> Depay 虚拟卡 -> 充值，优点是匿名性好，缺点是操作复杂
-* 开通 Plus 的另一条技术路线是: RMB -> nobepay 虚拟卡 -> 充值，优点是操作简单，缺点是需要绑定微信手机号等个人信息
-  * [nobepay 虚拟卡开卡教程](https://zhuanlan.zhihu.com/p/619289623), [nobepay 官网](https://www.nobepay.com/)
-  * [防止失效备份教程](imgs/nobepay_chatgpt.png)
+
+#### Plus 开通教程
+
+有以下三种方法：
+
+* [Depay卡：](https://github.com/gclhaha/chatGPT-plus-guide) 技术路线是 RMB -> USDT —> Depay 虚拟卡 -> 充值，优点是匿名性好，缺点是操作复杂
+* [nobepay 开卡：](https://zhuanlan.zhihu.com/p/619289623), 【[nobepay 官网](https://www.nobepay.com/)】，【[防止失效备份教程](imgs/nobepay_chatgpt.png)】 技术路线是: RMB -> nobepay 虚拟卡 -> 充值，优点是操作简单，缺点是需要绑定微信手机号等个人信息
+* [最新：Onekey Card 开卡：](https://juejin.cn/post/7223343320298324029) 技术路线是 RMB -> USDT —> Onekey 虚拟卡 -> 充值
 
 ![ChatGPT](imgs/openai_chatgpt.jpg)
 
