@@ -107,6 +107,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
     - [Auto-GPT](#auto-gpt)
     - [ChatGPT 控制所有AI模型: HuggingGPT](#chatgpt-控制所有ai模型-hugginggpt)
     - [babyagi](#babyagi)
+    - [MiniGPT-4](#minigpt-4)
     - [更多 AGI 项目](#更多-agi-项目)
   - [思考](#思考)
     - [ChatGPT 之父 Sam Altman: 万物摩尔定律](#chatgpt-之父-sam-altman-万物摩尔定律)
@@ -841,6 +842,12 @@ AutoGPT 正在互联网上掀起一场风暴，它无处不在。很快，已经
 
 ![babyagi](imgs/babyagi.jpg)
 
+### [MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4)
+
+2.CV 部分采用了开源的诸多模型如 Timm，DeiT 等
+
+代码、文档、视频、演示网站等内容齐全完善，开源质量很高，代码编写也很精妙，值得关注学习！
+
 ### 更多 AGI 项目
 -|-|-|-
 |[Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT) |![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/Auto-GPT?style=social)|An experimental open-source attempt to make GPT-4 fully autonomous.|-|
@@ -853,6 +860,7 @@ AutoGPT 正在互联网上掀起一场风暴，它无处不在。很快，已经
 |[OpenAGI](https://github.com/agiresearch/OpenAGI) |![GitHub Repo stars](https://img.shields.io/github/stars/agiresearch/OpenAGI?style=social)|When LLM (Large Language Models) Meets Domain Experts.|-|
 |[AI-legion](https://github.com/eumemic/ai-legion)|![GitHub Repo stars](https://img.shields.io/github/stars/eumemic/ai-legion?style=social)|An LLM-powered autonomous agent platform.|-|
 |[MicroGPT](https://github.com/muellerberndt/micro-gpt)|![GitHub Repo stars](https://img.shields.io/github/stars/muellerberndt/micro-gpt?style=social)|A minimal generic autonomous agent based on GPT3.5/4. Can analyze stock prices, perform network security tests, create art, and order pizza.|-|
+|[MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4)|![GitHub Repo stars](https://img.shields.io/github/stars/Vision-CAIR/MiniGPT-4?style=social)|MiniGPT-4: Enhancing Vision-language Understanding with Advanced Large Language Models.|-|
 
 ## 思考
 ### ChatGPT 之父 Sam Altman: 万物摩尔定律
