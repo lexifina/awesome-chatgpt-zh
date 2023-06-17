@@ -34,7 +34,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
 
 > 你好！我是ChatGPT，一个由OpenAI开发的大型语言模型，基于GPT-4架构。我的任务是通过自然语言处理技术，与用户进行交流并提供帮助。我可以回答问题、提供建议、进行简单对话等。我的知识截止于2021年9月，所以关于那之后的信息可能无法为您提供准确的答案。请随时向我提问，我会尽我所能帮助您。
 
-## [AI 生产力工具](docs/AI-tools.md)
+## [AI 生产力工具](docs/AI_tools.md)
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
