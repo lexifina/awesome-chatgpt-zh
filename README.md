@@ -14,8 +14,8 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
   - [什么是 ChatGPT ?](#什么是-chatgpt-)
   - [使用途径](#使用途径)
   - [如何与 ChatGPT 高效对话？——好的提示语学习](#如何与-chatgpt-高效对话好的提示语学习)
-  - [ChatGPT 插件](#chatgpt-插件)
   - [ChatGPT 应用](#chatgpt-应用)
+  - [ChatGPT 插件](#chatgpt-插件)
   - [ChatGPT 应用开发指南](#chatgpt-应用开发指南)
   - [LLMs: 大模型](#llms-大模型)
   - [AGI：通用人工智能之路](#agi通用人工智能之路)
@@ -85,5 +85,6 @@ The code that builds this repository was written with AI tools. No model output 
 - [SlimeNull](https://github.com/SlimeNull)
 - [SimFG](https://github.com/SimFG)
 - [wzpan](https://github.com/wzpan)
+- [eli64s](https://github.com/eli64s)
 
 如果您做出了重大贡献并希望得到认可，请随时与我们联系或提交一个更新此部分的 Pull Request。
