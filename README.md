@@ -12,8 +12,8 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
 
 - [🤖 ChatGPT 中文指南 🤖](#-chatgpt-中文指南-)
   - [什么是 ChatGPT ?](#什么是-chatgpt-)
-  - [使用途径](#使用途径)
-  - [如何与 ChatGPT 高效对话？——好的提示语学习](#如何与-chatgpt-高效对话好的提示语学习)
+  - [ChatGPT 使用途径](#chatgpt-使用途径)
+  - [与 ChatGPT 高效对话？——提示语学习](#与-chatgpt-高效对话提示语学习)
   - [ChatGPT 顶级爆款开源项目(10K+ Stars)](#chatgpt-顶级爆款开源项目10k-stars)
   - [ChatGPT 应用](#chatgpt-应用)
   - [ChatGPT 插件](#chatgpt-插件)
