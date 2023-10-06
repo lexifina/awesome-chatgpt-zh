@@ -4,6 +4,7 @@
   - [🚀 LangGPT —— 让人人都可快速编写高质量 Prompt!](#-langgpt--让人人都可快速编写高质量-prompt)
   - [ChatGPT Prompt 系统学习](#chatgpt-prompt-系统学习)
   - [Prompt 编写模式：如何将思维框架赋予机器](#prompt-编写模式如何将思维框架赋予机器)
+  - [多模态 prompts 精选 🔥](#多模态-prompts-精选-)
   - [💡 让生产力加倍的 ChatGPT 快捷指令](#-让生产力加倍的-chatgpt-快捷指令)
   - [💡 学习如何提示：Learn Prompting](#-学习如何提示learn-prompting)
   - [💡 提示语自动生成](#-提示语自动生成)
