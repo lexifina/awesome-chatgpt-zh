@@ -5,6 +5,7 @@
   - [ChatGPT Prompt 系统学习](#chatgpt-prompt-系统学习)
   - [Prompt 编写模式：如何将思维框架赋予机器](#prompt-编写模式如何将思维框架赋予机器)
   - [多模态 prompts 精选 🔥](#多模态-prompts-精选-)
+  - [Custom Instructions 精选](#custom-instructions-精选)
   - [💡 让生产力加倍的 ChatGPT 快捷指令](#-让生产力加倍的-chatgpt-快捷指令)
   - [💡 学习如何提示：Learn Prompting](#-学习如何提示learn-prompting)
   - [💡 提示语自动生成](#-提示语自动生成)
@@ -51,6 +52,9 @@ Prompt 编写模式是一份中文教程，介绍了系列 Prompt 编写模式�
 项目结构与速查表
 
 ![ChatGPT Prompt cheatsheet](imgs/prompt-simple-cheatsheet.jpg)
+
+### [Custom Instructions 精选](https://github.com/spdustin/ChatGPT-AutoExpert)
+用于 ChatGPT（非编码）和 ChatGPT 高级数据分析（编码）的超强自定义指令。
 
 ### 💡 [让生产力加倍的 ChatGPT 快捷指令](https://newzone.top/chatgpt/)
 
