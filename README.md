@@ -19,6 +19,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
   - [ChatGPT 应用](#chatgpt-应用)
   - [ChatGPT 插件](#chatgpt-插件)
   - [ChatGPT 应用开发指南](#chatgpt-应用开发指南)
+  - [Sora 指南](#sora-指南)
   - [LLMs: 大模型](#llms-大模型)
   - [AGI：通用人工智能之路](#agi通用人工智能之路)
   - [AI 生产力工具](#ai-生产力工具)
