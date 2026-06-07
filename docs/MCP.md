@@ -25,10 +25,14 @@
 
 ### MCP Servers — 浏览器自动化
 
+> 💡 更全面的浏览器/计算机自动化方案（Browser Use、Computer Use、agent 浏览器基础设施、AI 网页抓取等）见 [浏览器与计算机自动化](Browser_Computer_Use.md) 专章。
+
 |名称|链接|中文简介|
 |---|---|---|
 |Playwright MCP（微软官方）|[GitHub](https://github.com/microsoft/playwright-mcp)|微软官方 Playwright MCP，基于可访问性树驱动真实浏览器，比截图方案更快更可靠。|
+|Chrome DevTools MCP（Google 官方）|[GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)|Google 官方 MCP，让 Agent 控制真实 Chrome 做调试、性能分析与浏览器自动化。|
 |ExecuteAutomation Playwright MCP|[GitHub](https://github.com/executeautomation/mcp-playwright)|流行的 Playwright MCP 实现，支持浏览器与 API 自动化。|
+|Browser MCP|[GitHub](https://github.com/browsermcp/mcp)|让 Claude/Cursor/VS Code/Windsurf 等控制你本地浏览器的 MCP server。|
 
 ### MCP Servers — 开发与版本控制
 
