@@ -44,3 +44,24 @@ ChatGPT的强大能力是显而易见的，但对于人工智能领域不太熟�
 * 中文报道：[界面新闻：OpenAI回应安全性质疑，公布保障AI模型安全方法](https://www.jiemian.com/article/9194641.html)
 
 文章介绍了ChatGPT六个方面的安全部署，包括构建日益安全的AI系统、在实际使用中学习改进安全措施、保护儿童、尊重隐私、提高事实准确性，以及持续研究和参与。
+
+## 近年重要思考与长文（2024–2026）
+
+延续上文 2023 年的经典，下表整理了近两年关于 AI 未来、影响与人类处境的重磅文章、报告与演讲。链接均经核实、归属明确，优先一手来源。
+
+| 标题 | 链接 | 作者 / 出处 | 简介 |
+|---|---|---|---|
+| Machines of Loving Grace | [链接](https://darioamodei.com/essay/machines-of-loving-grace) |  | 2024.10 长文，从乐观视角描绘强 AI 如何在生物医学、心理健康、经济与治理上"把一个世纪的进步压缩到 5–10 年" |
+| Situational Awareness: The Decade Ahead | [链接](https://situational-awareness.ai/) | Leopold Aschenbrenner（前 OpenAI） | 2024.06 的 165 页系列长文，预测 AGI 在 2027 年前后到来，并引发智能爆炸与大国算力/安全竞赛 |
+| The Intelligence Age | [链接](https://ia.samaltman.com/) | Sam Altman | 2024.09 短文，宣告人类即将进入"智能时代"，每个人都将拥有一支虚拟专家组成的个人 AI 团队 |
+| Reflections | [链接](https://blog.samaltman.com/reflections) | Sam Altman | 2025.01 年终长文，首次明确"我们已经知道如何构建 AGI"，并把目标转向超级智能 |
+| Three Observations | [链接](https://blog.samaltman.com/three-observations) | Sam Altman | 2025.02，提出 AI 经济学三观察：智能≈log(资源)、使用成本每 12 个月降约 10 倍、线性智能带来超指数价值 |
+| The Gentle Singularity | [链接](https://blog.samaltman.com/the-gentle-singularity) | Sam Altman | 2025.06，提出"温和的奇点"——奇点不是爆炸时刻，而是逐点缓慢地与人类融合 |
+| The Urgency of Interpretability | [链接](https://www.darioamodei.com/post/the-urgency-of-interpretability) | Dario Amodei | 2025.04，警告我们对模型"黑箱"几乎一无所知，呼吁在失控前打开它 |
+| Core Views on AI Safety | [链接](https://www.anthropic.com/news/core-views-on-ai-safety) |  | 阐述其 AI 安全战略的纲领性文章，系统说明对进展时间表、风险来源与对齐路线的核心立场 |
+| Software Is Changing (Again) / 软件 3.0 | [链接](https://www.ycombinator.com/library/MW-andrej-karpathy-software-is-changing-again) | Andrej Karpathy（YC, 2025.06） | 提出"软件 3.0"：以自然语言为编程层，强调"部分自主"与"为 agent 而构建" |
+| "We're summoning ghosts, not building animals" | [链接](https://www.dwarkesh.com/p/andrej-karpathy) | Karpathy × Dwarkesh（2025.10） | 提出"这是 agent 的十年"，并以"我们在召唤幽灵，而非培育动物"概括 LLM 与生物智能的差异 |
+| 从扩展时代走向研究时代 | [链接](https://www.dwarkesh.com/p/ilya-sutskever-2) | Ilya Sutskever × Dwarkesh（2025.11） | Ilya 判断"扩展时代"近尾声，2026 起重回"研究时代"，并谈超级智能与泛化能力不足 |
+| The Bitter Lesson | [链接](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) | Richard Sutton | 2019 经典短文，至今高频被引：能借助算力扩展的通用方法，终将大幅胜过依赖人类领域知识的方法 |
+| International AI Safety Report 2025 | [链接](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025) | Yoshua Bengio 主编 | 约百位专家、多国支持的全球性 AI 安全权威报告，被视为 AI 领域的"IPCC 式"评估 |
+| AI 2027 | [链接](https://ai-2027.com/) | Daniel Kokotajlo 等（2025.04） | 引发广泛讨论的情景预测，逐月推演从 2025 到智能爆炸的两种结局 |

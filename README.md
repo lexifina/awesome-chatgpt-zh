@@ -18,10 +18,11 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前
   - [前沿大模型经典技术文章](#前沿大模型经典技术文章)
   - [ChatGPT 顶级爆款开源项目(10K+ Stars)](#chatgpt-顶级爆款开源项目10k-stars)
   - [ChatGPT 应用](#chatgpt-应用)
-  - [ChatGPT 插件](#chatgpt-插件)
+  - [ChatGPT 扩展能力 (GPTs / Actions)](#chatgpt-扩展能力-gpts--actions)
   - [ChatGPT 应用开发指南](#chatgpt-应用开发指南)
   - [Claude Skills 指南](#claude-skills-指南)
   - [MCP 模型上下文协议指南](#mcp-模型上下文协议指南)
+  - [Coding Agents 编程智能体]
   - [LLM 开发 RAG 指南](#llm-开发-rag-指南)
   - [Sora 指南](#sora-指南)
   - [LLMs: 大模型](#llms-大模型)
