@@ -23,6 +23,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前
   - [Claude Skills 指南](#claude-skills-指南)
   - [MCP 模型上下文协议指南](#mcp-模型上下文协议指南)
   - [Coding Agents 编程智能体]
+  - [Agent-First 为智能体而构建](#agent-first-为智能体而构建)
   - [LLM 开发 RAG 指南](#llm-开发-rag-指南)
   - [Sora 指南](#sora-指南)
   - [LLMs: 大模型](#llms-大模型)
@@ -52,6 +53,10 @@ Claude Skills（Agent Skills）让 AI 智能体按需加载专业能力，是构
 ## [MCP 模型上下文协议指南](docs/MCP.md)
 
 MCP（Model Context Protocol，模型上下文协议）是让 AI 无缝连接外部工具, 数据与系统的通用接口。本节精选了官方资源、主流客户端与各类知名 MCP Servers；完整中文资源大全（400+ Servers）见作者维护的 [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)。
+
+## [Agent-First 为智能体而构建](docs/Agent_First.md)
+
+软件正迎来"第二类用户"——AI 智能体。本节收录 Agent-First / Agent-Friendly 与 Agent Experience（AX）的理念、关键标准（llms.txt、AGENTS.md、MCP、NLWeb）、实践框架（agentsfirst.dev 九原则、AX 六层栈）与代表文章工具。
 
 ## ChatGPT 使用交流
 
