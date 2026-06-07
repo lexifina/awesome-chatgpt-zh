@@ -8,17 +8,20 @@
 
 [为方便国内访问, GitLab 镜像同步更新~](https://gitlab.com/awesomeai/awesome-chatgpt-zh)
 
-ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我们收集了各种免费和付费的ChatGPT资源，以及如何更有效地使用中文与 ChatGPT 进行交流的方法。我们收集了收集了ChatGPT应用开发的各种相关资源，也收集了基于 ChatGPT能力开发的生产力工具。在这个仓库中，您将找到丰富的 ChatGPT工具、应用和示例。
+ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前沿 AI 技术。我们收集了各种免费和付费的 ChatGPT 资源、高效使用中文与大模型交流的方法、应用开发的相关资源，以及基于大模型能力的生产力工具。项目持续跟进 AI 前沿：从 GPT-5、Claude 4、DeepSeek、Gemini 3 等最新大模型，到 Claude Skills、MCP（模型上下文协议）、AI Agent 智能体开发等当代核心主题，您都能在这里找到丰富的工具、应用与示例。
 
 - [🤖 ChatGPT 中文指南 🤖](#-chatgpt-中文指南-)
   - [什么是 ChatGPT ?](#什么是-chatgpt-)
   - [ChatGPT 使用途径](#chatgpt-使用途径)
   - [与 ChatGPT 高效对话？——Prompt工程指南](#与-chatgpt-高效对话prompt工程指南)
   - [OpenAI GPTs 指南](#openai-gpts-指南)
+  - [前沿大模型经典技术文章](#前沿大模型经典技术文章)
   - [ChatGPT 顶级爆款开源项目(10K+ Stars)](#chatgpt-顶级爆款开源项目10k-stars)
   - [ChatGPT 应用](#chatgpt-应用)
   - [ChatGPT 插件](#chatgpt-插件)
   - [ChatGPT 应用开发指南](#chatgpt-应用开发指南)
+  - [Claude Skills 指南](#claude-skills-指南)
+  - [MCP 模型上下文协议指南](#mcp-模型上下文协议指南)
   - [LLM 开发 RAG 指南](#llm-开发-rag-指南)
   - [Sora 指南](#sora-指南)
   - [LLMs: 大模型](#llms-大模型)
@@ -40,6 +43,14 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
 ## [OpenAI GPTs 指南](https://github.com/EmbraceAGI/Awesome-AI-GPTs)
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+## [Claude Skills 指南](docs/Claude_Skills.md)
+
+Claude Skills（Agent Skills）让 AI 智能体按需加载专业能力，是构建可复用、可组合智能体的新范式。本节精选了官方资源、聚合列表、知名技能仓库与工具教程；完整中文资源大全见作者维护的 [awesome-claude-skills-zh](https://github.com/yzfly/awesome-claude-skills-zh)。
+
+## [MCP 模型上下文协议指南](docs/MCP.md)
+
+MCP（Model Context Protocol，模型上下文协议）是让 AI 无缝连接外部工具, 数据与系统的通用接口。本节精选了官方资源、主流客户端与各类知名 MCP Servers；完整中文资源大全（400+ Servers）见作者维护的 [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)。
 
 ## ChatGPT 使用交流
 
