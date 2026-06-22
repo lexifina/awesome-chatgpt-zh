@@ -47,6 +47,7 @@
 |---|---|---|
 |Postgres MCP Pro|[GitHub](https://github.com/crystaldba/postgres-mcp)|PostgreSQL 的 MCP，提供索引调优、执行计划、健康检查与安全 SQL 执行。|
 |Filesystem MCP（官方参考）|[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)|官方文件系统服务器，提供受控的本地文件读写访问。|
+|OfficeCLI|[GitHub](https://github.com/iOfficeAI/OfficeCLI)|专为 AI Agent 打造的开源 Office 套件（C#，Apache-2.0），单二进制、无需安装 Office 即可读写 Word/Excel/PowerPoint，可作为 Skills/工具接入 Claude Code、Codex 等。|
 
 ### MCP Servers — 搜索与网页抓取
 
@@ -70,6 +71,7 @@
 |---|---|---|
 |Memory / Knowledge Graph MCP（官方）|[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)|官方基于知识图谱的持久化记忆服务器，为 Agent 提供结构化长期记忆。|
 |Sequential Thinking MCP（官方）|[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)|官方顺序思考服务器，引导模型进行分步结构化推理。|
+|MemPalace|[GitHub](https://github.com/MemPalace/mempalace)|开源、免费的 AI 记忆系统（Python，MIT），自称在公开基准上表现领先，基于 ChromaDB 提供向量化长期记忆，并通过 MCP 接入 Claude、Codex 等 Agent 客户端。社区开发活跃，已合并上千 PR。|
 
 ### 聚合列表与 MCP 市场/目录
 
