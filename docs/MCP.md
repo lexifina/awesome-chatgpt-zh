@@ -40,6 +40,7 @@
 |---|---|---|
 |GitHub MCP Server（官方）|[GitHub](https://github.com/github/github-mcp-server)|GitHub 官方 MCP，可读取 PR、提交评审、跨仓库搜索代码、管理 Issue 与触发工作流。|
 |Git MCP（官方参考）|[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/git)|官方 Git 仓库读写与操作服务器。|
+|codexpro|[GitHub](https://github.com/rebel0789/codexpro)|通过 MCP 把 ChatGPT 开发者模式当作本地编码 Agent，让其读写、操作你本机的代码仓库。|
 
 ### MCP Servers — 数据库与文件
 
