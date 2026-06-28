@@ -33,6 +33,7 @@
 |anthropics/skills（文档技能）|[GitHub](https://github.com/anthropics/skills/tree/main/skills)|官方文档处理技能集（docx/pdf/pptx/xlsx），支持公式、图表、表单填写、OCR 等生产级能力。|
 |alirezarezvani/claude-skills|[GitHub](https://github.com/alirezarezvani/claude-skills)|含 330+ 技能、30+ agents、70+ 命令的大型合集，覆盖工程、营销、产品、研究等多领域。|
 |Hacker0x01/claude-power-user|[GitHub](https://github.com/Hacker0x01/claude-power-user)|HackerOne 开源的 Claude Code 核心技能库。|
+|JuliusBrussee/caveman|[GitHub](https://github.com/JuliusBrussee/caveman)|"原始人语气"省 token 的 Claude Code 技能（MIT）：让模型用极简的"原始人"句式表达（why use many token when few token do trick），自称可削减约 65% 输出 token，趣味十足又能省钱。|
 
 ### 工具与基础设施
 
