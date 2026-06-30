@@ -32,6 +32,7 @@
 |obra/superpowers-skills|[GitHub](https://github.com/obra/superpowers-skills)|superpowers 插件的社区可编辑技能库，便于扩展与贡献。|
 |anthropics/skills（文档技能）|[GitHub](https://github.com/anthropics/skills/tree/main/skills)|官方文档处理技能集（docx/pdf/pptx/xlsx），支持公式、图表、表单填写、OCR 等生产级能力。|
 |alirezarezvani/claude-skills|[GitHub](https://github.com/alirezarezvani/claude-skills)|含 330+ 技能、30+ agents、70+ 命令的大型合集，覆盖工程、营销、产品、研究等多领域。|
+|wanshuiyin/Auto-claude-code-research-in-sleep|[GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)|ARIS（Auto-Research-In-Sleep）：用于自主 ML 研究的纯 Markdown 轻量技能，无框架、无锁定，内置 13 个研究工作流与持久化 Research Wiki，可跨 Claude Code、Codex、Cursor、Kimi、DeepSeek、GLM 等多种模型使用。|
 |Hacker0x01/claude-power-user|[GitHub](https://github.com/Hacker0x01/claude-power-user)|HackerOne 开源的 Claude Code 核心技能库。|
 |JuliusBrussee/caveman|[GitHub](https://github.com/JuliusBrussee/caveman)|"原始人语气"省 token 的 Claude Code 技能（MIT）：让模型用极简的"原始人"句式表达（why use many token when few token do trick），自称可削减约 65% 输出 token，趣味十足又能省钱。|
 
