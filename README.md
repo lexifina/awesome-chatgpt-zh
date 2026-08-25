@@ -8,7 +8,7 @@
 
 [为方便国内访问, GitLab 镜像同步更新~](https://gitlab.com/awesomeai/awesome-chatgpt-zh)
 
-ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前沿 AI 技术。我们收集了各种免费和付费的 ChatGPT 资源、高效使用中文与大模型交流的方法、应用开发的相关资源，以及基于大模型能力的生产力工具。项目持续跟进 AI 前沿：从 GPT-5、Claude 4、DeepSeek、Gemini 3 等最新大模型，到 Claude Skills、MCP（模型上下文协议）、AI Agent 智能体开发等当代核心主题，您都能在这里找到丰富的工具、应用与示例。
+ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前沿 AI 技术。我们收集了各种免费和付费的 ChatGPT 资源、高效使用中文与大模型交流的方法、应用开发的相关资源，以及基于大模型能力的生产力工具。项目持续跟进 AI 前沿：从 GPT-5、Claude 4、DeepSeek-V4、Gemini 3 等最新大模型，到 Claude Skills、MCP（模型上下文协议）、AI Agent 智能体开发等当代核心主题，您都能在这里找到丰富的工具、应用与示例。
 
 - [🤖 ChatGPT 中文指南 🤖](#-chatgpt-中文指南-)
   - [什么是 ChatGPT ?](#什么是-chatgpt-)
@@ -20,6 +20,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前
   - [ChatGPT 应用](#chatgpt-应用)
   - [ChatGPT 扩展能力 (GPTs / Actions)](#chatgpt-扩展能力-gpts--actions)
   - [ChatGPT 应用开发指南](#chatgpt-应用开发指南)
+  - [DeepSeek 生态指南](#deepseek-生态指南)
   - [Claude Skills 指南](#claude-skills-指南)
   - [MCP 模型上下文协议指南](#mcp-模型上下文协议指南)
   - [Coding Agents 编程智能体]
